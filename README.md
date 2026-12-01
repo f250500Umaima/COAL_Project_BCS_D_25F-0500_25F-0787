@@ -5,8 +5,8 @@
 ## Course & Team Information
 - **Course:** EL2003 — Computer Organization and Assembly Language (BCS Fall, 26)
 - **Campus:** National University of Computer & Emerging Sciences (Chiniot-Faisalabad Campus)
-- **Section:** BCS_D
-- **Repository:** `https://github.com/f250500Umaima/COAL_Project_BCS_D_25F-0500_25F-0787`
+- **Section:** BCS_3D
+- **Repository:** `[https://github.com/f250500Umaima/COAL_Project_BCS_D_25F-0500_25F-0787](https://github.com/f250500Umaima/COAL_Project_BCS_D_25F-0500_25F-0787.git)`
 - **Team Members:**
   - `Umaima Abdul Aziz` (`25F-0500`)
   - `Syed Inshaal Abbas` (`25F-0787`)
