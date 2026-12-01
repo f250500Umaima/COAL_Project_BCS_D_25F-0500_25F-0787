@@ -1223,7 +1223,7 @@ call DrawActiveMario
 call DrawHUD
 
 cmp byte [win_bonus_done], 1
-jne state_win_done
+jne near state_win_done
 
 ; Victory Overlay Box
 push word color_yellow
